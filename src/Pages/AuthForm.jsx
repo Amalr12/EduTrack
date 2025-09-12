@@ -131,7 +131,7 @@ function AuthForm({ register }) {
     //   <div></div>
     // </div>
     <>
-    <Header/>
+<Header/>
     <div className='grid md:grid-cols-3 w-full  bg-[url("https://www.shutterstock.com/image-photo/cyber-security-smartphone-protection-2fa-260nw-2488382255.jpg")] bg-center bg-cover h-[100vh]'>
                 <div></div>
                 <div className='p-5'>
@@ -142,7 +142,7 @@ function AuthForm({ register }) {
 
                         {register ? <h1 className='text-4xl text-white'>Register</h1> :
                             <h1 className='text-4xl text-white'>Login</h1>}
-
+    
                         {register && <div className='my-3 w-full'>
                             <label htmlFor="" className='text-white my-3'>User Name</label>
                             <input type="text" placeholder='Username' className='my-3 rounded p-2 w-full bg-white' />
@@ -164,7 +164,7 @@ function AuthForm({ register }) {
                         <div>
                             {register ? <p className='text-pink-600'>Are you Already a User?<Link
                            to={'/admindash'} className='text-blue-600 underline'>Login</Link> </p> :
-                                <p className='text-pink-600'>Are you a New User <Link to={'/adminhome'} className='text-black underline'>Register</Link></p>}
+                                <p className='text-pink-600'>Are you a New User <Link to={'/admindash'} className='text-black underline'>Register</Link></p>}
                         </div>
 
                     </form>

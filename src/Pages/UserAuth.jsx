@@ -56,7 +56,7 @@
   //   }
   // };import React, { useState } from "react";
 import { useDispatch } from "react-redux";
-import { useNavigate } from "react-router-dom";
+import { Link, useNavigate } from "react-router-dom";
 import { setUser } from "../redux/userSlice";
 import { registerAPI, loginAPI, findUserByEmailAPI } from "../service/allApi"; // <-- use service APIs
 import { toast } from "react-toastify";
@@ -157,10 +157,10 @@ function UserAuth() {
             <p className="text-sm text-gray-600 mb-4">
               To keep connected with us, please login with your personal info.
             </p>
-            <button onClick={() => setIsSignUp(false)}
+           <Link to={"/profile"}> <button onClick={() => setIsSignUp(false)}
               className="bg-black text-white px-4 py-2 rounded hover:bg-gray-800">
               SIGN IN
-            </button>
+            </button></Link>
           </div>
         ) : (
           <div className="w-full md:w-1/2 flex flex-col justify-center bg-black text-white p-8 border border-white rounded-lg md:rounded-l-none">
@@ -177,10 +177,10 @@ function UserAuth() {
                 autoComplete="current-password"
                 className="w-full p-2 bg-white text-gray-600 rounded"
                 onChange={handleChange} required />
-              <button type="submit"
+             <Link to={"/profile"} > <button type="submit"
                 className="bg-white text-black px-4 py-2 rounded hover:bg-gray-200">
                 SIGN IN
-              </button>
+              </button></Link>
               <p className="flex md:hidden">Are you a new User?<span onClick={() => setIsSignUp(true)} className="text-blue-600 ml-1 underline">Sign Up</span></p>
             </form>
           </div>

@@ -29,7 +29,7 @@ function Header() {
                             {dropDown&&<div anchor="bottom end" popover className=" p-3 absolute right-0 w-56 origin-top-right rounded-md bg-white shadow-lg outline-1 outline-black/5 transition transition-discrete [--anchor-gap:--spacing(2)] data-closed:scale-95 data-closed:transform data-closed:opacity-0 data-enter:duration-100 data-enter:ease-out data-leave:duration-75 data-leave:ease-in top-15">
                                 <div className="py-1 ">
                                    <Link to={"/authform"} > <a href="#" className="block px-4 py-2 text-sm text-gray-700 focus:bg-gray-100 focus:text-gray-900 focus:outline-hidden">Admin</a></Link>
-                                   <Link to={"/userlogin"} > <a href="#" className="block px-4 py-2 text-sm text-gray-700 focus:bg-gray-100 focus:text-gray-900 focus:outline-hidden">User</a></Link>
+                                   <Link to={"/userform"} > <a href="#" className="block px-4 py-2 text-sm text-gray-700 focus:bg-gray-100 focus:text-gray-900 focus:outline-hidden">User</a></Link>
                                 
                                     <form action="#" method="POST">
                                        <Link to={"/"} > <button type="submit" className="block w-full px-4 py-2 text-center text-sm text-gray-700 focus:bg-gray-100 focus:text-gray-900 focus:outline-hidden">Sign out</button></Link>
@@ -49,7 +49,7 @@ function Header() {
                             {dropDown&&<div anchor="bottom end" popover className=" p-3 absolute right-0 w-56 origin-top-right rounded-md bg-white shadow-lg outline-1 outline-black/5 transition transition-discrete [--anchor-gap:--spacing(2)] data-closed:scale-95 data-closed:transform data-closed:opacity-0 data-enter:duration-100 data-enter:ease-out data-leave:duration-75 data-leave:ease-in">
                                 <div className="py-1">
                                    <Link to={"/admindash"} > <a href="#" className="block px-4 py-2 text-center text-sm text-gray-700 focus:bg-gray-100 focus:text-gray-900 focus:outline-hidden">Admin</a></Link>
-                                   <Link to={"/userlogin"} > <a href="#" className="block px-4 py-2 text-center text-sm text-gray-700 focus:bg-gray-100 focus:text-gray-900 focus:outline-hidden">User</a></Link>
+                                   <Link to={"/profile"} > <a href="#" className="block px-4 py-2 text-center text-sm text-gray-700 focus:bg-gray-100 focus:text-gray-900 focus:outline-hidden">User</a></Link>
                                 
                                     <form action="#" method="POST">
                                         <button type="submit" className="block w-full px-4 py-2 text-center text-sm text-gray-700 focus:bg-gray-100 focus:text-gray-900 focus:outline-hidden">Sign out</button>
