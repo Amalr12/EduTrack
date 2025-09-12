@@ -170,7 +170,7 @@ const handleSubmit = async (e) => {
 
   return (
     <>
-    <Header/>
+   
     <div className='min-h-screen bg-gray-900 flex items-center justify-center bg-[url("https://www.shutterstock.com/image-photo/cyber-security-smartphone-protection-2fa-260nw-2488382255.jpg")] bg-center bg-cover h-[100vh]'>
       <div className="flex w-[710px] h-110 shadow-lg md:mx-0 mx-4">
         {/* Left / Sign Up */}
@@ -249,7 +249,7 @@ const handleSubmit = async (e) => {
         )}
       </div>
     </div>
-    <Footer/>
+    
     </>
   );
 }

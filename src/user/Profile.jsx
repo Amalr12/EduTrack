@@ -1,11 +1,12 @@
 import React, { useState } from 'react'
 import { Link } from 'react-router-dom';
 import Manageprofile from './Manageprofile';
+import Footer from '../Components/Footer';
 
-function Profile({setIsProfileUpdated}) {
+function Profile({ setIsProfileUpdated }) {
 
   const [profile, setProfile] = useState({
-    id:"1",
+    id: "1",
     name: " Amal",
     email: " amal@gmail.com",
     phone: " +91 9876543210",
@@ -67,18 +68,17 @@ function Profile({setIsProfileUpdated}) {
             </div>
           </div>
         </div>
-<div className="text-center p-2 mb-5 pb-5 flex justify-evenly">
-<Link to={"/course"}>
-    <button className='bg-black rounded p-2 text-white '>Course Registration </button>
-  
-</Link>
-<Link to={"/Mark"}>  <button className='btn bg-black rounded p-2 text-white'>View Marks</button></Link>
-<Manageprofile ProfileId={profile.id} setProfile={setProfile}   setIsProfileUpdated={setIsProfileUpdated}/>
-{/* <button className='bg-black text-white rounded p-2'>Update Profile</button> */}
-</div>
-      </div>
+        <div className="text-center p-2 mb-5 pb-5 flex justify-evenly">
+          <Link to={"/course"}>
+            <button className='bg-black rounded p-2 text-white '>Course Registration </button>
 
-    </>
+          </Link>
+          <Link to={"/Mark"}>  <button className='btn bg-black rounded p-2 text-white'>View Marks</button></Link>
+          <Manageprofile ProfileId={profile.id} setProfile={setProfile} setIsProfileUpdated={setIsProfileUpdated} />
+          {/* <button className='bg-black text-white rounded p-2'>Update Profile</button> */}
+        </div>
+      </div>
+   </>
   )
 }
 

@@ -1,4 +1,4 @@
-import React from 'react'
+import React, { useState } from 'react'
 import Sidebar from '../Components/Sidebar'
 import { FaBook, FaUsers, FaUserSecret } from 'react-icons/fa6'
 import { FcGraduationCap } from 'react-icons/fc'
@@ -9,9 +9,10 @@ import Footer from '../Components/Footer'
 import { Link } from 'react-router-dom'
 
 function AdminDash() {
+    const [studentdeltails, setStudentDetails] = useState([])
     return (
         <>
-        <Header/>
+       
             <div className="grid md:grid-cols-[1fr_4fr]">
                 <div>
                     <Sidebar />
@@ -35,7 +36,7 @@ function AdminDash() {
                                     <div className='flex justify-center items-center'><FaUsers className='text-3xl' /></div>
                                     <div className='text-2xl font-bold'>
                                         <Link to={"/adminstudents"} ><h1>Students</h1></Link>
-                                        <h1>32</h1>
+                                        <h1>30</h1>
                                     </div>
                                 </div>
                             </div>
@@ -56,7 +57,7 @@ function AdminDash() {
                     </div>
                 </div>
             </div>
-            <Footer/>
+           
 
             
         </>

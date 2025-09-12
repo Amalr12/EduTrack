@@ -6,7 +6,7 @@ import Footer from '../Components/Footer'
 function LandingPage() {
   return (
     <>
-    <Header/>
+  
     <div className='h-full'>
         <section className="hero-section  bg-light  ">
         <div className="hero-overlay transparent">
@@ -42,7 +42,7 @@ function LandingPage() {
         <p  className='text-justify mt-5'>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Quos sed culpa id quis qui, amet in accusamus ex reiciendis adipisci. Sequi accusantium beatae in molestiae magnam repellendus neque nisi corrupti.</p>
       </div>
     </div>
-    <Footer/>
+   
     </>
   )
 }

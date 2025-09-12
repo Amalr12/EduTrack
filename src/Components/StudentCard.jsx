@@ -53,7 +53,7 @@ function StudentCard({ student, setIsStudentAdded }) {
           <h1>Phone Number: {student?.phone}</h1>
           <h1>Course: {student?.course}</h1>
           <div className='p-3'>
-            <button onClick={() => {setModal(true),handleEdit(student?.id)}}  className='px-4 py-3 bg-blue-500 rounded'>Edit</button>
+            {/* <button onClick={() => {setModal(true),handleEdit(student?.id)}}  className='px-4 py-3 bg-blue-500 rounded'>Edit</button> */}
             <button onClick={() => handleDelete(student?.id)} className='px-4 py-3 bg-red-500 rounded ms-5'>Delete</button>
           </div>
 

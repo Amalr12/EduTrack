@@ -22,6 +22,8 @@ import Profile from './user/Profile'
 import Mark from './user/Mark'
 import Course from './user/Course'
 import UserForm from './Pages/UserForm'
+import Header from './Components/Header'
+import Footer from './Components/Footer'
 // >>>>>>> 5ddbbbe175e79cdc5cb66011a616d95db2b900bf
 
 function App() {
@@ -29,6 +31,7 @@ function App() {
 
   return (
     <>
+    <Header/>
       <Routes>
         <Route path='/' element={<LandingPage />} />
 
@@ -57,6 +60,7 @@ function App() {
 
       </Routes>
       <ToastContainer position="top-center" autoClose={3000} hideProgressBar={false} />
+      <Footer/>
     </>
   )
 }

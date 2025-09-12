@@ -9,7 +9,7 @@ import Footer from "../Components/Footer";
 function UserForm({register}) {
   return (
     <>
-<Header/>
+
     <div className='grid md:grid-cols-3 w-full  bg-[url("https://www.shutterstock.com/image-photo/cyber-security-smartphone-protection-2fa-260nw-2488382255.jpg")] bg-center bg-cover h-[100vh]'>
                 <div></div>
                 <div className='p-5'>
@@ -49,7 +49,7 @@ function UserForm({register}) {
                 </div>
                 <div></div>
             </div>
-            <Footer/>
+           
     </>
   )
 }

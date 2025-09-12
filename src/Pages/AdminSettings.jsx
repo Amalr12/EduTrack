@@ -9,7 +9,7 @@ import { MdManageAccounts, MdOutlineLineStyle, MdOutlineSecurity, MdRoomPreferen
 function AdminSettings() {
   return (
     <>
-      <Header/>
+      
       <div className='grid md:grid-cols-[1fr_4fr]'>
         <div>
           <Sidebar />
@@ -54,7 +54,7 @@ function AdminSettings() {
           
         </div>
       </div>
-      <Footer/>
+     
     </>
   )
 }

@@ -1,9 +1,12 @@
 import React from 'react'
 import { Link } from 'react-router-dom'
+import Header from '../Components/Header'
+import Footer from '../Components/Footer'
 
 function Mark() {
     return (
         <>
+      
             <div className='p-3'>
                 <Link to={"/profile"}>
                     <button className='btn bg-black text-white rounded  p-3'>View Profile</button>
@@ -12,7 +15,7 @@ function Mark() {
             </div>
             <h1 className='text-3xl text-center'>Marks Obtained</h1>
             <div className='flex justify-center items-center mt-10 bg-white '>
-                <div className='rounded-lg shadow-lg overflow-x-auto max-w-xl w-full'>
+                <div className='rounded-lg shadow-lg overflow-x-auto max-w-xl w-full mb-10'>
                     <table className='table-auto w-full  text-center bg-gray-100'>
                         <thead>
                             <tr>
@@ -53,6 +56,7 @@ function Mark() {
                 </div>
 
             </div>
+           
         </>
     )
 }

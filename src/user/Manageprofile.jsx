@@ -1,6 +1,8 @@
 import React, { useEffect, useState } from 'react'
 import { getalldataAPI, getEditProfileDataAPI, updateEditProfileDataAPI } from '../Service_user/allApi';
 import { MdCancel } from 'react-icons/md';
+import Header from '../Components/Header';
+import Footer from '../Components/Footer';
 
 function Manageprofile({ ProfileId, setProfile  }) {
     console.log(ProfileId);
@@ -53,6 +55,7 @@ function Manageprofile({ ProfileId, setProfile  }) {
             const result = await getEditProfileDataAPI(ProfileId)
             console.log(result);
             setProfileData(result.data)
+            
         } catch (error) {
             console.log(error);
         }
@@ -67,7 +70,8 @@ function Manageprofile({ ProfileId, setProfile  }) {
 
     return (
         <>
-            <button onClick={() => setModalStatus(true)} className="bg-black text-white p-2 rounded" >
+        
+            <button onClick={handleShow} className="bg-black text-white p-2 rounded" >
                 Edit Profile
             </button>
 
@@ -113,7 +117,7 @@ function Manageprofile({ ProfileId, setProfile  }) {
                     </div>
                 </div>}
 
-
+              
         </>
     )
 }

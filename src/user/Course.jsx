@@ -1,5 +1,7 @@
 import React, { useState } from 'react'
 import { Link } from 'react-router-dom';
+import Header from '../Components/Header';
+import Footer from '../Components/Footer';
 
 function Course() {
     const courses = [
@@ -72,6 +74,7 @@ function Course() {
                         </div>))}
                 </div>
             </div>
+          
         </>
     )
 }

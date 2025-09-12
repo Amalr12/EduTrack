@@ -76,7 +76,7 @@ function AdminStudents() {
           <h1 className='text-center text-3xl font-bold'>Students</h1>
           <div className='md:grid grid-cols-[8fr_1fr] m-10 items-center flex'>
             <div>
-              <h1 className='font-bold'>Total No.of Students : 10</h1>
+              <h1 className='font-bold'>Total No.of Students : <span>{studentdeltails?.length}</span></h1>
             </div>
             <div>
               <button onClick={() => setModal(true)} className='bg-blue-500 text-white font-bold px-4 py-3 rounded '>Add Student</button>
